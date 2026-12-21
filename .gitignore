@@ -5,3 +5,6 @@
 # Synthesis / build outputs
 build/
 outline/
+
+# Compiled software
+bin/
