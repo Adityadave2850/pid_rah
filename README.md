@@ -1,6 +1,5 @@
 # MPU-6050 tilt sensor → PID controller on an FPGA
-
-Hey! 👋 This project turns an FPGA into a little **auto-balancing brain**.
+This project is made to implement a drone processor/ co-processor system on Vicharak's vaaman single board computer but cna be use on any FPGA/ SoC platform for drone and self balancing system design
 
 It reads a cheap MPU-6050 motion sensor, figures out how much the sensor is tilted, and then works out
 "how hard should I push to get back to where I want to be?". That push comes out as a simple number
