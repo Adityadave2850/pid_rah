@@ -1,0 +1,7 @@
+# Simulation outputs
+*.vcd
+*.vvp
+
+# Synthesis / build outputs
+build/
+outline/
